@@ -344,7 +344,7 @@
     参数:login_token:string,customerId:string
     返回值:{"success":true|false}
 
-<b>37:获?蠖ㄒ锌ㄖ骷?</b><br/>
+<b>37:获取绑定银行卡主键</b><br/>
 
     URL:http://www.partywo.com/payPc/getBindBankCardId
     参数:login_token:string
