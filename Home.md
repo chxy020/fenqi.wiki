@@ -355,18 +355,22 @@
     URL:http://www.partywo.com/payPc/invokeBindBanCard
     参数:login_token:string,img_validate_key:string,
          img_validate_code:string图形验证码,
-         bindBankCardId:string绑定银行卡编号,customerId:string,cardno:string用户卡号,
+         bindBankCardId:string绑定银行卡编号,customerId:string,
+         cardno:string用户卡号,
          idcardno:string用户身份证,
 		     username:string持卡人姓名,phone:string银行预留电话
-    返回值:{"success":true,"obj":null,"list":null,"message":"","code":null,"token":""}
+    返回值:{"success":true,"obj":null,"list":null,"message":"",
+           "code":null,"token":""}
 
 <b>39:确认绑定银行卡</b><br/>
 
     URL:http://www.partywo.com/payPc/confirmBindBankcard
     参数:login_token:string,validate_code:string手机验证码,
          bindBankCardId:string绑定银行卡编号,
-         customerId:string用户编号,cardno:string银行卡号,bankCode:string银行编号
-    返回值:{"success":true,"obj":null,"list":null,"message":"","code":null,"token":""}
+         customerId:string用户编号,cardno:string银行卡号,
+         bankCode:string银行编号
+    返回值:{"success":true,"obj":null,"list":null,"message":"",
+           "code":null,"token":""}
 
 <b>40:获取用户绑定银行卡列表</b><br/>
 
@@ -380,17 +384,20 @@
 <b>41:支付请求</b><br/>
 
     URL:http://www.partywo.com/payPc/sendBindRequest
-    参数:login_token:string,customerId:string用户编号,repaymentRecordId:还款记录编号,
+    参数:login_token:string,customerId:string用户编号,
+         repaymentRecordId:还款记录编号,
          bindBankCardId绑定银行卡编号
-    返回值:{"success":true,"obj":{},"list":null,"message":"","code":null,"token":""}
+    返回值:{"success":true,"obj":{},"list":null,"message":"","code":null,
+           "token":""}
 
 <b>42:发送支付短信验证码</b><br/>
 
     URL:http://www.partywo.com/payPc/sendSmsByRepaymentRecordId
-    参数:login_token:string,img_validate_key:string,img_validate_code:string图形验证码,
+    参数:login_token:string,img_validate_key:string,
+         img_validate_code:string图形验证码,
          repaymentRecordId:string还款记录编号
-    返回值:{"success":true,"obj":{},"list":null,"message":"返回信息","code":null,
-           "token":""}
+    返回值:{"success":true,"obj":{},"list":null,"message":"返回信息",
+           "code":null,"token":""}
 
 <b>43:发送支付短信验证码</b><br/>
 
